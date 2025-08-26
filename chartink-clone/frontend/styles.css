@@ -1,0 +1,13 @@
+body { font-family: Inter, system-ui, sans-serif; margin: 0; background:#f6f8fa; color:#111; }
+.app { max-width:1200px; margin:18px auto; padding:12px; }
+header h1 { margin:0 0 12px 0; font-size:20px; }
+.layout { display:flex; gap:12px; }
+.left { flex: 0 0 340px; }
+.right { flex:1; display:grid; grid-template-columns: repeat(2, 1fr); gap:12px; }
+.chartCard { background:white; padding:8px; border-radius:8px; box-shadow:0 6px 18px rgba(15,15,15,0.06); }
+.watchlist { width:100%; border-collapse:collapse; background:white; padding:8px; border-radius:8px; box-shadow:0 6px 18px rgba(15,15,15,0.06); }
+.watchlist th, .watchlist td { padding:8px 10px; text-align:left; border-bottom:1px solid #eee; }
+.watchlist tr:last-child td { border-bottom: none; }
+.up { color: #0b7a3a; }
+.down { color: #d33; }
+footer { margin-top:14px; color:#666; font-size:13px; }
